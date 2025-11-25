@@ -1,0 +1,65 @@
+# 首先忽略所有内容，包括所有文件夹和文件
+* 
+
+# 然后取消忽略需要保留的内容
+
+# 保留 000 Panel 文件夹及其所有内容
+!000 Panel/
+!000 Panel/**
+
+# 保留 200 work 文件夹（但不包含里面内容）
+!200 work/
+# 忽略 200 work 文件夹内的所有内容
+200 work/**
+
+# 保留 250 科研笔记文件夹
+!250 科研笔记/
+# 保留 250 科研笔记的第一级子文件夹（但不包含里面内容）
+!250 科研笔记/学术-Li Zheng 课题组/
+# 250 科研笔记/学术-Li Zheng 课题组/**
+
+!250 科研笔记/学术-地点-论坛讲座/
+250 科研笔记/学术-地点-论坛讲座/**
+
+!250 科研笔记/学者/
+250 科研笔记/学者/**
+
+!250 科研笔记/方向 人地复杂系统 Multiagent DRL/
+!250 科研笔记/方向 人地复杂系统 Multiagent DRL/3 速览文献库-摘要-excel总结部分/**
+
+# 保留 Templates 文件夹及其所有内容
+!Templates/
+!Templates/**
+
+# 保留 README.md
+!README.md
+
+# 保留 .gitignore 本身
+!.gitignore
+
+# 系统文件（始终忽略）
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+~$*
+
+# Obsidian 配置文件
+.obsidian/
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.base
+*.log
+*.bak
+*.backup
+*.cache
+*.lock
